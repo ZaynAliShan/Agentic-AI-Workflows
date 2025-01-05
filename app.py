@@ -8,6 +8,7 @@ from dotenv import find_dotenv, load_dotenv
     # Improvement 100
 load_dotenv(find_dotenv())
     # Improvement 50
+    # Improvement 0
 
 # Page config
 st.set_page_config(
@@ -413,7 +414,7 @@ def main():
     st.sidebar.markdown(
         """
         <div class='sidebar-footer'>
-            <a href='https://github.com/gohar-alii/agentic-workflows' target='_blank' style='text-decoration: none;'>
+            <a href='https://github.com/ZaynAliShan/Agentic-AI-Workflows' target='_blank' style='text-decoration: none;'>
                 💻 GitHub Repository
             </a>
         </div>
