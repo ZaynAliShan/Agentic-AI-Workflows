@@ -233,7 +233,7 @@ def main():
         st.markdown(
             """
             <div class='sidebar-footer'>
-                <a href='https://github.com/gohar-alii/agentic-workflows' target='_blank' style='text-decoration: none;'>
+                <a href='https://github.com/ZaynAliShan/Agentic-AI-Workflows' target='_blank' style='text-decoration: none;'>
                     GitHub Repository
                 </a>
             </div>
