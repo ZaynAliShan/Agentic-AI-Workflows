@@ -7,6 +7,7 @@ from dotenv import find_dotenv, load_dotenv
 # Load environment variables
     # Improvement 42
     # Improvement 52
+    # Improvement 22
 load_dotenv(find_dotenv())
 
     # Improvement 2
