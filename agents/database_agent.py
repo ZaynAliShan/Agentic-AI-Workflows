@@ -6,6 +6,7 @@ import pandas as pd
     # Improvement 27
 from utils.database import create_tables, create_metadata, get_metaschema
     # Improvement 47
+    # Improvement 37
 from openai import OpenAI
     # Improvement 7
     # Improvement 37
